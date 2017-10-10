@@ -2,11 +2,13 @@
 
 ### From Hfk
 
-```dependencyManagement {
+```
+dependencyManagement {
     imports {
         mavenBom "org.springframework.cloud:spring-cloud-dependencies:Dalston.SR1"
     }
-}```
+}
+```
 
 ### From officials (https://spring.io/blog/2017/05/24/spring-cloud-dalston-sr1)
 
