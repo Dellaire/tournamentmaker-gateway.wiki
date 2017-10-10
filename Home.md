@@ -12,7 +12,8 @@ dependencyManagement {
 
 ### From officials (https://spring.io/blog/2017/05/24/spring-cloud-dalston-sr1)
 
-`<dependencyManagement>
+```
+<dependencyManagement>
     <dependencies>
         <dependency>
             <groupId>org.springframework.cloud</groupId>
@@ -33,15 +34,17 @@ dependencyManagement {
         <artifactId>spring-cloud-starter-eureka</artifactId>
     </dependency>
     ...
-</dependencies>`
+</dependencies>
+```
 
 ### From Maven Repository (https://mvnrepository.com/artifact/org.springframework.cloud/spring-cloud-dependencies/Dalston.RC1)
 
-`<!-- https://mvnrepository.com/artifact/org.springframework.cloud/spring-cloud-dependencies -->
+```
+<!-- https://mvnrepository.com/artifact/org.springframework.cloud/spring-cloud-dependencies -->
 <dependency>
     <groupId>org.springframework.cloud</groupId>
     <artifactId>spring-cloud-dependencies</artifactId>
     <version>Dalston.RC1</version>
     <type>pom</type>
 </dependency>
-`
+```
